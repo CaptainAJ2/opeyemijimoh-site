@@ -6,7 +6,7 @@ window.PROJECTS = [
 
   { slug: 'hasbro-epic', title: 'EPIC Co-op Project', summary: 'Development of a customizable product concept through prototyping, manufacturing process planning, sourcing and cost analysis.', tags: ['Product development', 'Manufacturing planning', 'Quality assurance', 'Prototyping'], image: '', label: 'Hasbro | Jul to Dec 2026', start: '2026-07', end: '2026-12' },
 
-  { slug: 'hasbro-additive-manufacturing', title: '3D-Printed Nerf Components', summary: 'Design, prototyping and performance testing of SLA and FDM alternatives to injection-molded components.', tags: ['SLA', 'FDM', 'Failure analysis', 'Prototype testing'], image: '', label: 'Hasbro | Aug to Nov 2026', start: '2026-08', end: '2026-11' },
+  { slug: 'hasbro-additive-manufacturing', title: '3D-Printed Nerf Components', summary: 'Design, prototyping and performance testing of SLA and FDM alternatives to injection-molded components.', tags: ['SLA', 'FDM', 'Failure analysis', 'Prototype testing'], image: 'images/hasbro-additive.jpg', label: 'Hasbro | Aug to Nov 2026', start: '2026-08', end: '2026-11' },
 
   { slug: 'hasbro-competitive-teardown', title: 'Competitive Teardown and Material Cost Analysis', summary: 'Disassembly and characterization of approximately 160 components across four competitor products to estimate material costs.', tags: ['Product teardown', 'Material characterization', 'Excel', 'Cost modeling'], image: '', label: 'Hasbro | Jun to Jul 2026', start: '2026-06', end: '2026-07' },
 
