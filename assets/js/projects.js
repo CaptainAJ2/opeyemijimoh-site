@@ -2,7 +2,7 @@
    The home page sorts by end date (newest first), then start date. Use YYYY-MM. */
 
 window.PROJECTS = [
-  { slug: 'hasbro-color-spec-automation', title: 'Product Color-Spec Automation', summary: 'AI-assisted workflow for retrieving, validating and updating missing product specifications in a manufacturing planning workbook.', tags: ['Python', 'Claude Code', 'Excel COM', 'Office Open XML'], image: '', label: 'Hasbro | Oct to Dec 2026', start: '2026-10', end: '2026-12' },
+  { slug: 'hasbro-color-spec-automation', title: 'Product Color-Spec Automation', summary: 'AI-assisted workflow for retrieving, validating and updating missing product specifications in a manufacturing planning workbook.', tags: ['Python', 'Claude Code', 'Excel COM', 'Office Open XML'], image: 'images/hasbro-product.jpg', label: 'Hasbro | Oct to Dec 2026', start: '2026-10', end: '2026-12' },
 
   { slug: 'hasbro-epic', title: 'EPIC Co-op Project', summary: 'Development of a customizable product concept through prototyping, manufacturing process planning, sourcing and cost analysis.', tags: ['Product development', 'Manufacturing planning', 'Quality assurance', 'Prototyping'], image: 'images/hasbro-epic.png', label: 'Hasbro | Jul to Dec 2026', start: '2026-07', end: '2026-12' },
 
