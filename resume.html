@@ -13,31 +13,37 @@
     <link rel="stylesheet" href="assets/css/lcars.css">
 
     <style>
-        .resume-projects {
-            grid-column: 1 / -1;
-            margin: 0.4em 0 0.2em;
-            padding-left: 1.5em;
-            font-size: 1rem;
-        }
+        .resume-row .resume-projects {
+        grid-column: 1 / -1;
+        margin: 0.5em 0 0.2em;
+        padding-left: 1.5em;
 
-        .resume-projects li {
-            margin: 0.25em 0;
-        }
+        font-family: "Antonio", "Arial Narrow", sans-serif;
+        font-size: 1rem;
+        line-height: 1.7;
+        letter-spacing: .08em;
+        text-transform: uppercase;
+    }
 
-        .resume-projects a {
-            color: inherit;
-            text-decoration: none;
-            border-bottom: 1px solid var(--c);
-        }
+    .resume-row .resume-projects li {
+        margin: 0.35em 0;
+    }
 
-        .resume-projects a::after {
-            content: " \2192";
-            color: var(--c);
-        }
+    .resume-row .resume-projects a {
+        font-weight: 600;
+        color: #e6ebf3;
+        text-decoration: none;
+        border-bottom: 2px solid var(--c);
+    }
 
-        .resume-projects a:hover {
-            color: var(--c);
-        }
+    .resume-row .resume-projects a::after {
+        content: " \2192";
+        color: var(--c);
+    }
+
+    .resume-row .resume-projects a:hover {
+        color: var(--c);
+    }
     </style>
 </head>
 
