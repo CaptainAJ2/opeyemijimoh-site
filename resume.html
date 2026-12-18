@@ -11,7 +11,36 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;500;600;700&family=Barlow:wght@400;600&display=swap">
     <link rel="stylesheet" href="assets/css/lcars.css">
+
+    <style>
+        .resume-projects {
+            grid-column: 1 / -1;
+            margin: 0.4em 0 0.2em;
+            padding-left: 1.5em;
+            font-size: 1rem;
+        }
+
+        .resume-projects li {
+            margin: 0.25em 0;
+        }
+
+        .resume-projects a {
+            color: inherit;
+            text-decoration: none;
+            border-bottom: 1px solid var(--c);
+        }
+
+        .resume-projects a::after {
+            content: " \2192";
+            color: var(--c);
+        }
+
+        .resume-projects a:hover {
+            color: var(--c);
+        }
+    </style>
 </head>
+
 <body>
 
 <header class="bar">
@@ -38,7 +67,9 @@
     <h1>Resume</h1>
 
     <ul class="actions">
-        <li><a href="assets/Opeyemi_Jimoh_Resume.pdf" class="btn">Download PDF</a></li>
+        <li>
+            <a href="assets/Opeyemi_Jimoh_Resume.pdf" class="btn">Download PDF</a>
+        </li>
     </ul>
 
     <section class="panel">
@@ -62,12 +93,33 @@
                 <h3>Project Engineering Co-op</h3>
                 <p>Hasbro, Inc., Pawtucket, Rhode Island</p>
                 <span class="when">June 2026 to December 2026</span>
+
+                <ul class="resume-projects">
+                    <li>
+                        <a href="hasbro-epic.html">EPIC Co-op Project</a>
+                    </li>
+                    <li>
+                        <a href="hasbro-additive-manufacturing.html">3D-Printed Nerf Components</a>
+                    </li>
+                    <li>
+                        <a href="hasbro-competitive-teardown.html">Competitive Teardown and Material Cost Analysis</a>
+                    </li>
+                    <li>
+                        <a href="hasbro-color-spec-automation.html">Product Color-Spec Automation</a>
+                    </li>
+                </ul>
             </div>
 
             <div class="resume-row">
-                <h3><a href="boilerbird-recovery.html">Undergraduate Researcher</a></h3>
+                <h3>Undergraduate Researcher</h3>
                 <p>CODELab, Purdue University</p>
                 <span class="when">January 2026 to May 2026</span>
+
+                <ul class="resume-projects">
+                    <li>
+                        <a href="boilerbird-recovery.html">BoilerBird Recovery System</a>
+                    </li>
+                </ul>
             </div>
 
             <div class="resume-row">
@@ -82,30 +134,6 @@
     <section class="panel">
         <h2>Projects and clubs</h2>
         <div class="pb">
-
-            <div class="resume-row">
-                <h3><a href="hasbro-color-spec-automation.html">Product Color-Spec Automation</a></h3>
-                <p>Hasbro, Play-Doh</p>
-                <span class="when">October 2026 to December 2026</span>
-            </div>
-
-            <div class="resume-row">
-                <h3><a href="hasbro-epic.html">EPIC: Customizable Figure Concept</a></h3>
-                <p>Hasbro Co-op Team Project</p>
-                <span class="when">July 2026 to December 2026</span>
-            </div>
-
-            <div class="resume-row">
-                <h3><a href="hasbro-additive-manufacturing.html">3D-Printed Nerf Components</a></h3>
-                <p>Hasbro, Nerf</p>
-                <span class="when">August 2026 to November 2026</span>
-            </div>
-
-            <div class="resume-row">
-                <h3><a href="hasbro-competitive-teardown.html">Competitive Teardown and Material Cost Analysis</a></h3>
-                <p>Hasbro, Nerf</p>
-                <span class="when">June 2026 to July 2026</span>
-            </div>
 
             <div class="resume-row">
                 <h3>Manufacturing Engineer</h3>
@@ -182,8 +210,8 @@
                 aria-label="Resume">
 
                 <svg viewBox="0 0 24 24" aria-hidden="true">
-                    <path fill="none" stroke="currentColor" stroke-width="2"
-                        stroke-linejoin="round"
+                    <path fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linejoin="round"
                         d="M6 2h9l5 5v15H6zM14 2v6h6M9 13h8M9 17h8"/>
                 </svg>
 
@@ -197,8 +225,8 @@
             aria-label="Email">
 
             <svg viewBox="0 0 24 24" aria-hidden="true">
-                <path fill="none" stroke="currentColor" stroke-width="2"
-                    stroke-linejoin="round"
+                <path fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linejoin="round"
                     d="M3 5h18v14H3zM3 6l9 7 9-7"/>
             </svg>
 
