@@ -8,7 +8,7 @@ window.PROJECTS = [
 
   { slug: 'hasbro-additive-manufacturing', title: '3D-Printed Nerf Components', summary: 'Design, prototyping and performance testing of SLA and FDM alternatives to injection-molded components.', tags: ['SLA', 'FDM', 'Failure analysis', 'Prototype testing'], image: 'images/hasbro-additive.jpg', label: 'Hasbro | Aug to Nov 2026', start: '2026-08', end: '2026-11' },
 
-  { slug: 'hasbro-competitive-teardown', title: 'Competitive Teardown and Material Cost Analysis', summary: 'Disassembly and characterization of approximately 160 components across four competitor products to estimate material costs.', tags: ['Product teardown', 'Material characterization', 'Excel', 'Cost modeling'], image: '', label: 'Hasbro | Jun to Jul 2026', start: '2026-06', end: '2026-07' },
+  { slug: 'hasbro-competitive-teardown', title: 'Competitive Teardown and Material Cost Analysis', summary: 'Disassembly and characterization of approximately 160 components across four competitor products to estimate material costs.', tags: ['Product teardown', 'Material characterization', 'Excel', 'Cost modeling'], image: 'images/hasbro-comp.jpg', label: 'Hasbro | Jun to Jul 2026', start: '2026-06', end: '2026-07' },
 
   { slug: 'boilerbird-recovery', title: 'BoilerBird recovery system', summary: 'Recovery system design for a UAV at Purdue CODELab.', tags: ['MATLAB', 'Siemens NX', 'Decision matrix'], image: 'images/boilerbird-craft.png', label: 'Spring 2026', start: '2026-01', end: '2026-05' },
 
